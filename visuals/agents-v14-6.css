@@ -1,0 +1,78 @@
+/* V14.6 — AI-System only. Magic UI Terminal's Mac window structure, proportions,
+   sequential type/fade mechanics (ported for Astro + offline HTML preview). */
+.case-page--agents .agents-overview-visual {
+  padding:0; border:0; background:none; box-shadow:none;
+  overflow:visible; display:flex; align-items:center; min-height:0;
+}
+.ai-magic-terminal {
+  width:100%; max-width:660px; height:382px;
+  min-width:0; overflow:hidden; border:1px solid #e1e1e5;
+  background:#fff; border-radius:19px; box-shadow:none;
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+  color:#141414; text-align:left; display:flex; flex-direction:column;
+}
+.ai-magic-terminal-bar {
+  flex:0 0 48px; display:flex; align-items:center; gap:11px;
+  padding:0 21px; border-bottom:1px solid #e6e6e9;
+}
+.ai-magic-terminal-bar span {width:10px;height:10px;border-radius:50%;background:#ff5f57;flex:0 0 auto;}
+.ai-magic-terminal-bar span:nth-child(2){background:#febc2e}
+.ai-magic-terminal-bar span:nth-child(3){background:#28c840}
+.ai-magic-terminal-body {
+  flex:1; min-height:0; padding:18px 20px 22px; overflow-y:auto; overflow-x:hidden;
+  scrollbar-width:none; overscroll-behavior-y:contain;
+}
+.ai-magic-terminal-body::-webkit-scrollbar{display:none}
+.ai-terminal-line {
+  display:block; min-height:1.62em; font-size:clamp(13px,1.15vw,17px);
+  line-height:1.62; letter-spacing:-.025em; overflow-wrap:anywhere; margin:0;
+  white-space:pre-wrap; font-weight:450;
+}
+.ai-terminal-ok {color:#00c447}
+.ai-terminal-info {color:#4e69ee}
+.ai-terminal-muted {color:#87878c}
+.ai-magic-terminal[data-ready="true"] .ai-terminal-line:not([data-visible="true"]){opacity:0;}
+.ai-magic-terminal[data-ready="true"] .ai-terminal-line[data-visible="true"]{opacity:1;transition:opacity .32s ease;}
+.ai-terminal-line[data-ai-terminal-type]::after {content:"";display:inline-block;width:1.5px;height:1.05em;vertical-align:-.12em;margin-left:1px;background:currentColor;opacity:0}
+.ai-terminal-line[data-ai-terminal-type].is-typing::after{opacity:1;animation:ai-terminal-cursor .65s steps(1) infinite}
+@keyframes ai-terminal-cursor{50%{opacity:0}}
+@media(max-width:980px){.case-page--agents .agents-overview-visual{justify-content:center}.ai-magic-terminal{max-width:740px;height:380px}}
+@media(max-width:640px){.ai-magic-terminal{height:340px;border-radius:16px}.ai-magic-terminal-bar{flex-basis:44px;padding-inline:16px}.ai-magic-terminal-body{padding:16px}.ai-terminal-line{font-size:clamp(12.5px,3vw,15px)}}
+@media(prefers-reduced-motion:reduce){.ai-magic-terminal[data-ready="true"] .ai-terminal-line{opacity:1!important;transition:none!important}.ai-terminal-line::after{animation:none!important}}
+
+/* Titanium device: one fixed 16:10 screen for all six slides, not size-bound to images. */
+.case-page--agents .ai-laptop-gallery{
+  --ai-brass-1:#b7c1cd;--ai-brass-2:#8795a6;--ai-brass-3:#4e5c6b;--ai-brass-4:#dce3eb;
+  --ai-screen-bg:#eef2f6;
+}
+.case-page--agents .ai-laptop-lid{
+  border-color:#536173;
+  background:linear-gradient(140deg,#e3e9f0 0%,#a3afbd 32%,#586777 72%,#7d8b9b 100%);
+  box-shadow:0 15px 35px -26px rgba(41,59,77,.45);
+}
+.case-page--agents .ai-laptop-top{background:linear-gradient(180deg,#677585,#4d596a)}
+.case-page--agents .ai-laptop-top span{background:#a3b2c2;box-shadow:0 0 0 2px #526174}
+.case-page--agents .ai-laptop-base{background:linear-gradient(180deg,#eff3f6 0%,#cbd5e0 42%,#7b8b9b 90%,#b4c0cc 100%)}
+.case-page--agents .ai-laptop-base span{background:#a4b1be}
+.case-page--agents .ai-laptop-screen{aspect-ratio:16 / 9.5!important;transition:none!important;}
+.case-page--agents .ai-laptop-screen::before{display:none}
+.case-page--agents .ai-laptop-screen>img{object-fit:contain;object-position:center center;filter:none}
+
+/* V14.8 — Orb floats directly on the white final section.
+   No gray tile, surrounding border, card shadow, or artificial circular blur.
+   The original React Bits shader, cursor-follow, and click response remain intact. */
+.case-page--agents .agents-future-visual.ai-orb-stage {
+  min-height:365px; aspect-ratio:1.25; position:sticky; top:24px;
+  padding:0; display:block; overflow:hidden; border-radius:0;
+  border:0;
+  background:transparent;
+  box-shadow:none;
+}
+.ai-orb-stage astro-island{position:absolute;inset:0;display:block;height:100%;width:100%;z-index:2}
+.ai-orb-stage .orb-container{position:absolute;inset:0;width:100%;height:100%;overflow:hidden;background:transparent}
+.ai-orb-stage .orb-canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.ai-orb-stage .orb-static-fallback{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none;z-index:1;transition:opacity .3s ease}
+.ai-orb-stage .orb-static-fallback svg{display:block;width:100%;height:100%;max-width:100%;max-height:100%}
+.ai-orb-stage[data-orb-ready="true"] .orb-static-fallback{opacity:0;visibility:hidden}
+@media(max-width:960px){.case-page--agents .agents-future-visual.ai-orb-stage{position:relative;top:auto;max-height:500px;aspect-ratio:1.4}}
+@media(max-width:640px){.case-page--agents .agents-future-visual.ai-orb-stage{min-height:265px;aspect-ratio:1.15;border-radius:0}}

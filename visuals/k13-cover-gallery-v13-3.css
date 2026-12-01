@@ -1,0 +1,54 @@
+/* K13 only. Keeps the B2C and other project pages unchanged. */
+.case-page--k13 .story-head.story-head--k13 {
+  display:block!important;
+  padding:clamp(22px,3vw,44px) 0 clamp(24px,3vw,42px)!important;
+  margin:0;
+}
+.case-page--k13 .k13-cover-grid {
+  display:grid;
+  grid-template-columns:minmax(245px,.83fr) minmax(0,1.17fr);
+  gap:clamp(35px,5vw,78px);
+  align-items:center;
+}
+.case-page--k13 .k13-cover-dossier {
+  align-self:center;
+  min-height:278px;
+  display:flex;
+  align-items:center;
+  min-width:0;
+  padding:clamp(24px,3vw,40px);
+  background:linear-gradient(160deg,#f4f7fa,#eaf0f6);
+  border:1px solid #e0e8ef;
+  border-radius:19px;
+}
+.case-page--k13 .k13-cover-details {display:grid;gap:0;width:100%;margin:0}
+.case-page--k13 .k13-cover-details>div {display:grid;grid-template-columns:80px minmax(0,1fr);gap:12px;padding:18px 0;border-bottom:1px solid #d0dce8}
+.case-page--k13 .k13-cover-details>div:first-child {border-top:1px solid #d0dce8}
+.case-page--k13 .k13-cover-details dt {font-size:12px;font-weight:700;color:#63778d}
+.case-page--k13 .k13-cover-details dd {margin:0;font-size:14px;font-weight:750;line-height:1.4;color:#1d3043}
+.case-page--k13 .k13-cover-copy {min-width:0;align-self:center}
+.case-page--k13 .k13-cover-copy .case-page-label {display:block;margin-bottom:19px}
+.case-page--k13 .k13-cover-copy h1 {font-size:clamp(43px,4.8vw,72px);max-width:13ch;line-height:1.06;margin:0 0 24px}
+.case-page--k13 .k13-cover-copy .deck {max-width:37ch!important;font-size:clamp(19px,1.7vw,23px);line-height:1.52;margin:0}
+@media(max-width:780px) {
+  .case-page--k13 .k13-cover-grid {grid-template-columns:1fr;gap:28px}
+  .case-page--k13 .k13-cover-copy {order:-1}
+  .case-page--k13 .k13-cover-dossier {padding:22px 24px;min-height:0}
+  .case-page--k13 .k13-cover-details>div {padding:13px 0}
+}
+@media(max-width:520px) {
+  .case-page--k13 .k13-cover-copy h1 {font-size:clamp(35px,9vw,47px)}
+  .case-page--k13 .k13-cover-dossier {padding:22px}
+  .case-page--k13 .k13-cover-details>div {grid-template-columns:72px minmax(0,1fr)}
+}
+
+/* Match the established B2C presentation and keep the intro readable */
+.case-page--k13 .k13-cover-dossier{background:#eef3f7;border-color:#e0e7ee;min-height:285px}
+.case-page--k13 .k13-cover-details>div{grid-template-columns:85px minmax(0,1fr)}
+@media(max-width:780px){.case-page--k13 .k13-cover-copy{order:0}.case-page--k13 .k13-cover-dossier{order:1}}
+/* Proportions close to the approved B2C cover: compact dossier, roomy title. */
+@media (min-width:781px){
+  .case-page--k13 .k13-cover-grid{grid-template-columns:minmax(255px,335px) minmax(0,1fr);gap:clamp(35px,5.5vw,78px)}
+  .case-page--k13 .k13-cover-copy h1{max-width:17ch}
+  .case-page--k13 .k13-cover-copy .deck{max-width:48ch!important}
+}

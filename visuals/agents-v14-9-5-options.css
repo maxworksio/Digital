@@ -1,0 +1,6 @@
+/* V14.9.5A/B revised: self-contained visible dynamic block. */
+.case-page--agents .agents-future-visual.ai-bits-stage{background:linear-gradient(150deg,#f9fbfd,#f2f6fb);border:1px solid #e6ecf2;box-shadow:none;min-height:350px;display:flex;align-items:center;justify-content:center;padding:10px}
+.case-page--agents .agents-future-visual.ai-bits-stage .ai-bits-stage-inner{width:100%;min-height:330px;height:100%;max-width:100%;position:relative;overflow:hidden;border-radius:18px;background:linear-gradient(180deg,rgba(255,255,255,.45),rgba(244,248,251,.65))}
+.case-page--agents .ai-bits-stage-inner svg{display:block;width:100%;height:100%}
+@media(max-width:960px){.case-page--agents .agents-future-visual.ai-bits-stage,.case-page--agents .ai-bits-stage-inner{min-height:320px}}
+@media(max-width:640px){.case-page--agents .agents-future-visual.ai-bits-stage,.case-page--agents .ai-bits-stage-inner{min-height:290px}}

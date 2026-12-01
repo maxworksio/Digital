@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" role="img" aria-label="Автоматизированный поиск и структурирование сведений о партнёрах">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#fafdff"/><stop offset="1" stop-color="#edf2f7"/></linearGradient><linearGradient id="hl" x2="0" y2="1"><stop stop-color="#eef2fb"/><stop offset="1" stop-color="#e7edf7"/></linearGradient><filter id="s"><feDropShadow dx="0" dy="13" stdDeviation="20" flood-color="#738aa4" flood-opacity=".12"/></filter></defs>
+<rect width="1280" height="800" rx="26" fill="url(#bg)"/>
+<rect x="54" y="57" width="1172" height="688" rx="24" fill="#fff" stroke="#dbe4ed" filter="url(#s)"/>
+<rect x="54" y="57" width="1172" height="87" rx="24" fill="#f7f9fb"/><rect x="54" y="120" width="1172" height="24" fill="#f7f9fb"/>
+<circle cx="96" cy="100" r="8" fill="#d3dce6"/><circle cx="123" cy="100" r="8" fill="#d3dce6"/><circle cx="150" cy="100" r="8" fill="#d3dce6"/>
+
+<text x="200" y="108" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="27" font-weight="700" fill="#24354a">Поиск и структурирование партнёров</text>
+<text x="94" y="193" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="15" font-weight="750" fill="#71879e">ИСТОЧНИКИ</text>
+<text x="483" y="193" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="15" font-weight="750" fill="#71879e">КРИТЕРИИ</text>
+<text x="866" y="193" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="15" font-weight="750" fill="#71879e">БАЗА ДЛЯ РАБОТЫ</text>
+<rect x="86" y="216" width="310" height="445" rx="20" fill="#fbfcfe" stroke="#dde5ef"/>
+<rect x="470" y="216" width="316" height="445" rx="20" fill="#fbfcfe" stroke="#dde5ef"/>
+<rect x="852" y="216" width="338" height="445" rx="20" fill="#fbfcfe" stroke="#dde5ef"/>
+<rect x="110" y="246" width="262" height="88" rx="14" fill="#fff" stroke="#e1e8ee"/>
+<circle cx="144" cy="278" r="16" fill="#e8eef7"/>
+<text x="144" y="284" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#456280" text-anchor="middle">1</text>
+<text x="174" y="284" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="19" font-weight="650" fill="#273d53">Открытые площадки</text>
+<text x="174" y="311" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="13" font-weight="450" fill="#8293a5">Публикации и профили</text>
+<rect x="110" y="357" width="262" height="88" rx="14" fill="#fff" stroke="#e1e8ee"/>
+<circle cx="144" cy="389" r="16" fill="#e8eef7"/>
+<text x="144" y="395" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#456280" text-anchor="middle">2</text>
+<text x="174" y="395" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="19" font-weight="650" fill="#273d53">Тематика</text>
+<text x="174" y="422" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="13" font-weight="450" fill="#8293a5">Контент и аудитория</text>
+<rect x="110" y="468" width="262" height="88" rx="14" fill="#fff" stroke="#e1e8ee"/>
+<circle cx="144" cy="500" r="16" fill="#e8eef7"/>
+<text x="144" y="506" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#456280" text-anchor="middle">3</text>
+<text x="174" y="506" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="19" font-weight="650" fill="#273d53">Формат</text>
+<text x="174" y="533" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="13" font-weight="450" fill="#8293a5">Способы интеграции</text>
+<path d="M397 437 C425 437 439 437 466 437" fill="none" stroke="#9fb3cc" stroke-width="3" stroke-linecap="round"/>
+<path d="M455 430 L468 437 L455 444" fill="none" stroke="#9fb3cc" stroke-width="3" stroke-linecap="round"/>
+<text x="500" y="275" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="24" font-weight="680" fill="#23364c">Фильтрация данных</text>
+<text x="500" y="318" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="15" font-weight="480" fill="#60788f">Учитываются заданные критерии</text>
+<rect x="499" y="352" width="255" height="51" rx="12" fill="#f1f5fa" stroke="#e0e7f0"/>
+<circle cx="529" cy="377" r="15" fill="#dbe7f4"/>
+<text x="529" y="382" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="15" font-weight="750" fill="#4f7391" text-anchor="middle">✓</text>
+<text x="556" y="384" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="17" font-weight="590" fill="#2c4258">Площадка</text>
+<rect x="499" y="420" width="255" height="51" rx="12" fill="#f1f5fa" stroke="#e0e7f0"/>
+<circle cx="529" cy="445" r="15" fill="#dbe7f4"/>
+<text x="529" y="450" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="15" font-weight="750" fill="#4f7391" text-anchor="middle">✓</text>
+<text x="556" y="452" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="17" font-weight="590" fill="#2c4258">Тематика</text>
+<rect x="499" y="488" width="255" height="51" rx="12" fill="#f1f5fa" stroke="#e0e7f0"/>
+<circle cx="529" cy="513" r="15" fill="#dbe7f4"/>
+<text x="529" y="518" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="15" font-weight="750" fill="#4f7391" text-anchor="middle">✓</text>
+<text x="556" y="520" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="17" font-weight="590" fill="#2c4258">Формат</text>
+<rect x="499" y="556" width="255" height="51" rx="12" fill="#f1f5fa" stroke="#e0e7f0"/>
+<circle cx="529" cy="581" r="15" fill="#dbe7f4"/>
+<text x="529" y="586" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="15" font-weight="750" fill="#4f7391" text-anchor="middle">✓</text>
+<text x="556" y="588" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="17" font-weight="590" fill="#2c4258">Релевантность</text>
+<path d="M790 437 C812 437 828 437 848 437" fill="none" stroke="#9fb3cc" stroke-width="3" stroke-linecap="round"/>
+<path d="M837 430 L850 437 L837 444" fill="none" stroke="#9fb3cc" stroke-width="3" stroke-linecap="round"/>
+<rect x="875" y="246" width="292" height="59" rx="13" fill="#eaf0f7"/>
+<text x="892" y="282" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#2a4056">Структурированная база</text>
+<rect x="875" y="332" width="292" height="53" rx="10" fill="#fff" stroke="#e4eaf0"/>
+<circle cx="895" cy="358" r="6" fill="#acbad4"/>
+<text x="914" y="364" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" fill="#345068">Площадка</text>
+<rect x="1102" y="350" width="46" height="16" rx="8" fill="#edf1f7"/>
+<rect x="875" y="398" width="292" height="53" rx="10" fill="#fff" stroke="#e4eaf0"/>
+<circle cx="895" cy="424" r="6" fill="#c0b4df"/>
+<text x="914" y="430" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" fill="#345068">Тематика</text>
+<rect x="1102" y="416" width="46" height="16" rx="8" fill="#edf1f7"/>
+<rect x="875" y="464" width="292" height="53" rx="10" fill="#fff" stroke="#e4eaf0"/>
+<circle cx="895" cy="490" r="6" fill="#a8caca"/>
+<text x="914" y="496" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" fill="#345068">Формат</text>
+<rect x="1102" y="482" width="46" height="16" rx="8" fill="#edf1f7"/>
+<rect x="875" y="530" width="292" height="53" rx="10" fill="#fff" stroke="#e4eaf0"/>
+<circle cx="895" cy="556" r="6" fill="#b7c7d5"/>
+<text x="914" y="562" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" fill="#345068">Для проверки</text>
+<rect x="1102" y="548" width="46" height="16" rx="8" fill="#edf1f7"/>
+<text x="95" y="710" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="13" font-weight="760" fill="#8a9aab">ПРАКТИЧЕСКИЙ СЦЕНАРИЙ</text>
+<text x="1170" y="710" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="13" font-weight="760" fill="#8a9aab" text-anchor="end">AI-SYSTEM</text>
+</svg>

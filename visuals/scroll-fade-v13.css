@@ -1,0 +1,209 @@
+/* V13 — Smart Scroll Fade. One shared copy treatment on Home + B2C IT.
+   Progressive enhancement: without JS all text remains readable in normal flow. */
+.fade-scroll {
+  --fade-edge: 46px;
+  position: relative;
+  width: 100%;
+  min-width: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  overscroll-behavior-y: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  -webkit-overflow-scrolling: touch;
+  touch-action: pan-y;
+  color: inherit;
+}
+.fade-scroll::-webkit-scrollbar { display: none; }
+.fade-scroll:focus-visible { outline: 2px solid #7899b4; outline-offset: 3px; border-radius: 3px; }
+.fade-scroll.fade-scroll--end:not(.fade-scroll--start) {
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 calc(100% - var(--fade-edge)), transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 0%, #000 calc(100% - var(--fade-edge)), transparent 100%);
+}
+.fade-scroll.fade-scroll--start:not(.fade-scroll--end) {
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 var(--fade-edge), #000 100%);
+  mask-image: linear-gradient(to bottom, transparent 0%, #000 var(--fade-edge), #000 100%);
+}
+.fade-scroll.fade-scroll--start.fade-scroll--end {
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 var(--fade-edge), #000 calc(100% - var(--fade-edge)), transparent 100%);
+  mask-image: linear-gradient(to bottom, transparent 0%, #000 var(--fade-edge), #000 calc(100% - var(--fade-edge)), transparent 100%);
+}
+.fade-scroll > :first-child { margin-top: 0 !important; }
+.fade-scroll > :last-child { margin-bottom: 0 !important; }
+/* Permanent, consistent heights only for interactive tabs. */
+.practice-section .showcase-copy .fade-scroll { height: 320px; --fade-edge: 45px; }
+.practice-section .showcase-copy .fade-scroll .showcase-detail { font-size: 18px !important; line-height: 1.65 !important; margin: 0 0 18px !important; max-width: none; }
+.practice-section .showcase-copy .fade-scroll .showcase-extra { font-size: 17px !important; line-height: 1.57 !important; margin-top: 14px; }
+.practice-section .showcase-panel { align-items: start !important; }
+/* Keep every slide in this set the same total height. A measured max height
+   is supplied by ShowcaseTabs' existing built-in panel measuring code. */
+.practice-section .showcase-panels { min-height: var(--panel-max-height, 520px) !important; }
+.practice-section .showcase-panel { min-height: 0 !important; }
+/* Home: substantive text in hero and about, without concealing headings/links. */
+.hero .hero-grid .fade-scroll { max-height: 305px; }
+.hero .hero-grid .fade-scroll p { line-height: 1.65 !important; }
+.about-section .about-grid .fade-scroll { max-height: 292px; }
+.about-section .about-grid .fade-scroll p { font-size: 18px; line-height: 1.67; }
+.about-section .about-grid .fade-scroll--profile { max-height: 164px; }
+/* B2C IT: five directions: full copy in equally sized scrollable windows. */
+.case-page--service .direction-panel-copy .fade-scroll { height: 320px; --fade-edge: 49px; }
+.case-page--service .direction-panel-copy .fade-scroll p { font-size: clamp(20px,1.75vw,24px) !important; line-height: 1.56 !important; max-width: none !important; margin: 0 0 20px !important; }
+.case-page--service .direction-panel-copy .fade-scroll p + p { margin-top: 0 !important; }
+.case-page--service .direction-panel-copy { align-self: center !important; }
+/* Two long editorial sections: the same fade, without replacing their layouts. */
+.case-page--service .service-overview-copy .fade-scroll { max-height: 315px; }
+.case-page--service .service-overview-copy .fade-scroll p { max-width: none; }
+.case-page--service .service-overview-copy .fade-scroll p + p { margin-top: 16px; }
+.case-page--service .service-outro-copy .fade-scroll { max-height: 295px; }
+.case-page--service .service-outro-copy .fade-scroll p { font-size: 19px; line-height: 1.64; max-width: none; }
+.case-page--service .service-outro-copy .fade-scroll p + p { margin-top: 16px; }
+/* Responsive: size the scroll viewport, not the text itself, so it stays legible. */
+@media (max-width: 840px) {
+  .practice-section .showcase-copy .fade-scroll { height: 290px; }
+  .case-page--service .direction-panel-copy .fade-scroll { height: 290px; }
+  .case-page--service .direction-panel-copy .fade-scroll p { font-size: 20px !important; }
+  .hero .hero-grid .fade-scroll { max-height: 290px; }
+}
+@media (max-width: 520px) {
+  .fade-scroll { --fade-edge: 35px; }
+  .practice-section .showcase-copy .fade-scroll { height: 282px; --fade-edge: 36px; }
+  .practice-section .showcase-copy .fade-scroll .showcase-detail { font-size: 17.5px !important; line-height: 1.58 !important; margin-bottom: 16px !important; }
+  .practice-section .showcase-copy .fade-scroll .showcase-extra { font-size: 16.5px !important; }
+  .case-page--service .direction-panel-copy .fade-scroll { height: 282px; --fade-edge: 37px; }
+  .case-page--service .direction-panel-copy .fade-scroll p { font-size: 19px !important; line-height: 1.57 !important; }
+  .hero .hero-grid .fade-scroll { max-height: 298px; }
+  .about-section .about-grid .fade-scroll { max-height: 260px; }
+  .about-section .about-grid .fade-scroll--profile { max-height: 185px; }
+  .about-section .about-grid .fade-scroll p { font-size: 17px; }
+  .case-page--service .service-overview-copy .fade-scroll { max-height: 296px; }
+  .case-page--service .service-outro-copy .fade-scroll { max-height: 272px; }
+  .case-page--service .service-outro-copy .fade-scroll p { font-size: 18px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .fade-scroll { scroll-behavior: auto !important; }
+}
+
+
+/* V13 refinement: lighter text density, Nov 22 */
+.hero .hero-grid .fade-scroll{max-height:322px;max-width:59ch;margin-top:20px}
+.hero .hero-grid .fade-scroll .lead{font-size:clamp(18.5px,1.55vw,20.5px)!important;line-height:1.68!important;margin-bottom:18px!important}
+.hero .hero-grid .fade-scroll p:not(.lead){font-size:17.75px!important;line-height:1.69!important}
+
+.practice-section .showcase-copy .fade-scroll .showcase-detail{font-size:19px!important;line-height:1.68!important;margin:0 0 19px!important}
+.practice-section .showcase-copy .fade-scroll .showcase-extra{font-size:17.5px!important;line-height:1.6!important}
+
+.case-page--service .service-overview-copy{max-width:560px!important}
+.case-page--service .service-overview-copy .fade-scroll{max-height:328px;max-width:35ch;margin-top:18px}
+.case-page--service .service-overview-copy .fade-scroll .case-story-lead{font-size:clamp(21px,1.7vw,25px)!important;line-height:1.6!important}
+.case-page--service .service-overview-copy .fade-scroll .case-story-support{font-size:clamp(18.5px,1.45vw,21px)!important;line-height:1.68!important}
+
+.case-page--service .direction-panel-copy{max-width:490px!important;align-self:center!important}
+.case-page--service .direction-panel-copy .fade-scroll{height:320px;max-width:34ch;--fade-edge:49px;margin-top:16px}
+.case-page--service .direction-panel-copy .fade-scroll p{font-size:clamp(21px,1.82vw,25px)!important;line-height:1.61!important;margin:0 0 21px!important}
+
+.case-page--service .service-outro-copy{max-width:500px!important}
+.case-page--service .service-outro-copy .fade-scroll{max-height:308px;max-width:35ch;margin-top:16px}
+.case-page--service .service-outro-copy .fade-scroll p{font-size:20px;line-height:1.68}
+
+@media (max-width:840px){
+  .hero .hero-grid .fade-scroll{max-height:304px;margin-top:18px}
+  .practice-section .showcase-copy .fade-scroll .showcase-detail{font-size:18.5px!important}
+  .case-page--service .direction-panel-copy .fade-scroll p{font-size:20px!important;line-height:1.6!important}
+  .case-page--service .service-overview-copy .fade-scroll .case-story-lead{font-size:20px!important}
+}
+@media (max-width:520px){
+  .hero .hero-grid .fade-scroll{max-height:308px;max-width:none;margin-top:16px}
+  .hero .hero-grid .fade-scroll .lead{font-size:17.5px!important;line-height:1.66!important}
+  .hero .hero-grid .fade-scroll p:not(.lead){font-size:16.75px!important;line-height:1.66!important}
+  .practice-section .showcase-copy .fade-scroll .showcase-detail{font-size:18px!important;line-height:1.6!important;margin-bottom:17px!important}
+  .practice-section .showcase-copy .fade-scroll .showcase-extra{font-size:16.75px!important}
+  .case-page--service .service-overview-copy{max-width:100%!important}
+  .case-page--service .service-overview-copy .fade-scroll{max-height:304px;max-width:none;margin-top:14px}
+  .case-page--service .service-overview-copy .fade-scroll .case-story-lead{font-size:19px!important;line-height:1.58!important}
+  .case-page--service .service-overview-copy .fade-scroll .case-story-support{font-size:17.5px!important;line-height:1.64!important}
+  .case-page--service .direction-panel-copy{max-width:100%!important}
+  .case-page--service .direction-panel-copy .fade-scroll{height:286px;max-width:none;margin-top:12px}
+  .case-page--service .direction-panel-copy .fade-scroll p{font-size:19.5px!important;line-height:1.58!important;margin-bottom:18px!important}
+  .case-page--service .service-outro-copy{max-width:100%!important}
+  .case-page--service .service-outro-copy .fade-scroll{max-height:284px;max-width:none;margin-top:14px}
+  .case-page--service .service-outro-copy .fade-scroll p{font-size:18.5px!important;line-height:1.64!important}
+}
+
+/* V13.1: paragraph scale consistency and light spacing refinements.
+   Preserve the original Scroll Fade interaction and approved content. */
+/* Hero: lift headline group slightly and provide a deliberate breathing gap. */
+.hero .hero-grid { padding-top: clamp(40px, 4.6vw, 66px); }
+.hero .hero-grid .fade-scroll { margin-top: 34px; }
+.hero .hero-grid .fade-scroll p.lead,
+.hero .hero-grid .fade-scroll p:not(.lead) {
+  font-size: 19px !important;
+  line-height: 1.68 !important;
+}
+.hero .hero-grid .fade-scroll p.lead { margin-bottom: 20px !important; }
+
+/* One paragraph scale per text panel, including secondary paragraphs. */
+.practice-section .showcase-copy .fade-scroll .showcase-extra {
+  font-size: 19px !important;
+  line-height: 1.68 !important;
+}
+.about-section .about-grid .fade-scroll p {
+  font-size: 18px !important;
+  line-height: 1.67 !important;
+}
+.case-page--service .service-overview-copy .fade-scroll {
+  max-width: 41ch;
+}
+.case-page--service .service-overview-copy .fade-scroll .case-story-lead,
+.case-page--service .service-overview-copy .fade-scroll .case-story-support {
+  font-size: clamp(21px, 1.7vw, 25px) !important;
+  line-height: 1.62 !important;
+}
+.case-page--service .service-outro-copy .fade-scroll p {
+  font-size: 20px !important;
+  line-height: 1.68 !important;
+}
+
+@media (max-width: 840px) {
+  .hero .hero-grid { padding-top: 38px; }
+  .hero .hero-grid .fade-scroll { margin-top: 28px; }
+  .case-page--service .service-overview-copy .fade-scroll .case-story-lead,
+  .case-page--service .service-overview-copy .fade-scroll .case-story-support {
+    font-size: 20px !important;
+  }
+}
+@media (max-width: 520px) {
+  .hero .hero-grid { padding-top: 29px; }
+  .hero .hero-grid .fade-scroll { margin-top: 25px; }
+  .hero .hero-grid .fade-scroll p.lead,
+  .hero .hero-grid .fade-scroll p:not(.lead) {
+    font-size: 17.5px !important;
+    line-height: 1.66 !important;
+  }
+  .practice-section .showcase-copy .fade-scroll .showcase-extra {
+    font-size: 18px !important;
+    line-height: 1.6 !important;
+  }
+  .about-section .about-grid .fade-scroll p { font-size: 17px !important; }
+  .case-page--service .service-overview-copy .fade-scroll {
+    max-width: none;
+  }
+  .case-page--service .service-overview-copy .fade-scroll .case-story-lead,
+  .case-page--service .service-overview-copy .fade-scroll .case-story-support {
+    font-size: 19px !important;
+    line-height: 1.6 !important;
+  }
+  .case-page--service .service-outro-copy .fade-scroll p {
+    font-size: 18.5px !important;
+    line-height: 1.64 !important;
+  }
+}
+
+/* V14.9.3: homepage-only type scale. Do not alter fade-scroll dimensions. */
+.hero .hero-grid .fade-scroll p.lead,
+.hero .hero-grid .fade-scroll p:not(.lead){font-size:20.5px!important;line-height:1.62!important}
+.about-section .about-grid .fade-scroll p{font-size:20px!important;line-height:1.62!important}
+@media(max-width:520px){
+  .hero .hero-grid .fade-scroll p.lead,
+  .hero .hero-grid .fade-scroll p:not(.lead){font-size:18.5px!important;line-height:1.58!important}
+  .about-section .about-grid .fade-scroll p{font-size:18.5px!important;line-height:1.6!important}
+}

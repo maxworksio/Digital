@@ -1,0 +1,39 @@
+/* V14.9.4 — approved size-only refinements on the homepage.
+   Does not change scroll viewport dimensions, texts or case pages. */
+@media (min-width: 761px) {
+  .hero .hero-grid .hero-photo img {
+    transform: scale(1.18);
+    transform-origin: center center;
+  }
+}
+/* Keep a balanced portrait on narrow screens. */
+@media (max-width: 760px) {
+  .hero .hero-grid .hero-photo img {
+    transform: scale(1.10);
+    transform-origin: center center;
+  }
+}
+/* Larger, consistent text across all six homepage competence tabs.
+   The existing .fade-scroll height and fade masks remain unchanged. */
+.practice-section .showcase-copy .fade-scroll p,
+.practice-section .showcase-copy .fade-scroll .showcase-detail,
+.practice-section .showcase-copy .fade-scroll .showcase-extra {
+  font-size: 21px !important;
+  line-height: 1.60 !important;
+}
+@media (max-width: 840px) {
+  .practice-section .showcase-copy .fade-scroll p,
+  .practice-section .showcase-copy .fade-scroll .showcase-detail,
+  .practice-section .showcase-copy .fade-scroll .showcase-extra {
+    font-size: 19.5px !important;
+    line-height: 1.58 !important;
+  }
+}
+@media (max-width: 520px) {
+  .practice-section .showcase-copy .fade-scroll p,
+  .practice-section .showcase-copy .fade-scroll .showcase-detail,
+  .practice-section .showcase-copy .fade-scroll .showcase-extra {
+    font-size: 18.5px !important;
+    line-height: 1.58 !important;
+  }
+}

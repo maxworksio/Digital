@@ -1,0 +1,21 @@
+/* V14.9.6: only two approved homepage layout adjustments. */
+/* Portrait: slightly larger and to the right; original transparent file unchanged. */
+@media(min-width:761px){
+  .hero .hero-grid .hero-photo img{transform:translateX(-6%) scale(1.15)!important;transform-origin:center center}
+}
+@media(max-width:760px){
+  .hero .hero-grid .hero-photo img{transform:translateX(0px) scale(1.14)!important;transform-origin:center center}
+}
+/* About: place the cycle in already unused upper-right whitespace, outside text flow. */
+.about-section .about-right-column{position:relative;min-width:0}
+@media(min-width:761px){
+ .about-section .about-right-column .about-idea-flow{
+   position:absolute;left:50%;transform:translateX(-50%);top:-168px;width:min(100%,500px);max-width:500px;height:132px;
+   margin:0!important;pointer-events:none;z-index:1
+ }
+ .about-section .about-right-column .about-idea-flow svg{width:100%;height:100%;display:block}
+}
+@media(max-width:760px){
+ .about-section .about-right-column .about-idea-flow{display:none} /* No empty space on narrow screens; preserve text positions. */
+}
+@media(prefers-reduced-motion:reduce){.about-section .flow-pulse{display:none}}

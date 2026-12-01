@@ -1,0 +1,163 @@
+/* V14.9.8 — ONLY B2C project two requested sections. */
+@media(min-width:781px){
+  /* Larger story copy while preserving the existing page and scroll dimensions. */
+  .case-page--service .case-primary.service-overview{
+    grid-template-columns:minmax(0,1.10fr) minmax(0,.90fr)!important;
+    gap:clamp(20px,2.4vw,38px)!important;
+  }
+  .case-page--service .service-overview-copy{
+    max-width:none!important;min-width:0!important;width:100%;
+  }
+  .case-page--service .service-overview-copy .case-story-lead,
+  .case-page--service .service-overview-copy .case-story-support{
+    max-width:none!important;
+  }
+  .case-page--service .direction-panel{
+    grid-template-columns:minmax(0,1.14fr) minmax(0,.86fr)!important;
+    gap:clamp(20px,2.6vw,40px)!important;
+    align-items:start!important;
+  }
+  .case-page--service .direction-panel-copy{
+    max-width:none!important;min-width:0!important;width:100%!important;
+    padding-top:clamp(6px,.9vw,16px)!important;
+  }
+  .case-page--service .direction-panel-copy h3{max-width:18ch!important;}
+  .case-page--service .direction-panel-copy p{max-width:none!important;width:100%;}
+}
+/* Story visualization keeps its size as a composition, with a slightly larger inner card. */
+.case-page--service .service-business-visual:has(.ref-journey){min-width:0!important;}
+.case-page--service .ref-journey-canvas{height:412px!important;}
+.case-page--service .ref-journey-glass{inset:26px 9% 20px 9%!important;}
+.case-page--service .ref-journey-screen{
+  inset:39px 8% 25px 11%!important;border-radius:23px;
+}
+.case-page--service .ref-journey-pane{
+  padding:clamp(25px,3.4vw,40px)!important;
+  justify-content:center!important;gap:clamp(16px,2vw,24px);
+}
+.case-page--service .ref-journey-pane strong{
+  font-family:inherit;font-size:clamp(31px,3.2vw,46px)!important;
+  font-weight:750;line-height:1.06;max-width:100%;overflow-wrap:break-word;
+}
+.case-page--service .ref-journey-pane p{
+  font-size:clamp(15px,1.38vw,19px)!important;
+  max-width:31ch;margin:0!important;line-height:1.55!important;color:#5b7085;
+}
+/* Product tab: phone centered in the free middle area, all controls grouped to the right. */
+.case-page--service .service-product-phone{width:100%;min-width:0}
+.case-page--service .service-product-phone .device-showcase{
+  position:relative;display:grid;grid-template-columns:minmax(210px,232px) minmax(170px,220px);
+  grid-template-rows:auto auto auto;column-gap:clamp(18px,2vw,26px);row-gap:12px;
+  align-items:center!important;justify-content:center;min-width:0;
+}
+.case-page--service .service-product-phone .device-phone{
+  grid-column:1;grid-row:1 / span 3;width:min(100%,214px)!important;
+  justify-self:center;margin-inline:auto!important;
+}
+.case-page--service .service-product-phone .device-pills{
+  grid-column:2;grid-row:1 / span 2;max-width:100%!important;display:flex;
+  justify-content:flex-start;align-content:flex-start;gap:7px;margin:0;min-width:0;
+}
+.case-page--service .service-product-phone .device-caption{
+  grid-column:2;grid-row:3;position:static;width:100%!important;max-width:100%!important;
+  margin:0;z-index:3;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:12px;
+}
+.case-page--service .service-product-phone .device-caption p{max-width:22ch;margin:0!important}
+.case-page--service .service-product-phone .device-controls{
+  display:flex;flex-direction:row!important;align-items:center;justify-content:flex-start!important;gap:9px;
+}
+.case-page--service .service-product-phone .device-controls button{min-height:42px;min-width:42px;width:42px;height:42px}
+.case-page--service .service-product-phone .device-note{grid-column:1 / -1;max-width:100%;text-align:left}
+@media(max-width:1000px) and (min-width:781px){
+  .case-page--service .direction-panel{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr)!important;gap:18px!important}
+  .case-page--service .direction-panel-copy h3{font-size:clamp(31px,3.5vw,41px)!important}
+  .case-page--service .direction-panel-copy p{font-size:clamp(18px,2vw,20px)!important}
+  .case-page--service .service-product-phone .device-showcase{grid-template-columns:minmax(198px,214px) minmax(156px,200px);column-gap:16px}
+}
+@media(max-width:780px){
+  .case-page--service .case-primary.service-overview,
+  .case-page--service .direction-panel{grid-template-columns:1fr!important;gap:26px!important}
+  .case-page--service .service-overview-copy .case-story-lead,
+  .case-page--service .service-overview-copy .case-story-support,
+  .case-page--service .direction-panel-copy p{max-width:100%!important}
+}
+@media(max-width:520px){
+  .case-page--service .ref-journey-canvas{height:350px!important;}
+  .case-page--service .ref-journey-glass{inset:28px 7% 20px 7%!important;}
+  .case-page--service .ref-journey-screen{inset:42px 8% 25px 10%!important;}
+  .case-page--service .ref-journey-pane{padding:23px 20px!important;gap:13px}
+  .case-page--service .ref-journey-pane strong{font-size:clamp(27px,8vw,34px)!important}
+  .case-page--service .ref-journey-pane p{font-size:clamp(13px,3.65vw,16px)!important}
+  .case-page--service .service-product-phone .device-showcase{display:flex;flex-direction:column;justify-content:flex-start;align-items:center!important}
+  .case-page--service .service-product-phone .device-phone{width:min(100%,194px)!important}
+  .case-page--service .service-product-phone .device-caption{position:static;transform:none;margin:-4px auto 0;align-items:center;text-align:center}
+  .case-page--service .service-product-phone .device-controls{flex-direction:row!important;justify-content:center!important}
+  .case-page--service .service-product-phone .device-pills{justify-content:center;margin:0 auto}
+  .case-page--service .service-product-phone .device-note{text-align:center}
+}
+/* Text window WIDTH only. Existing Scroll Fade max-height/height are left untouched. */
+@media(min-width:781px){
+  .case-page--service .service-overview-copy .fade-scroll{
+    width:100%;max-width:min(100%,52ch)!important;
+  }
+  .case-page--service .direction-panel-copy .fade-scroll{
+    width:100%;max-width:min(100%,49ch)!important;
+  }
+}
+
+/* V14.9.10: shared final layout for Astro and HTML review. */
+@media(min-width:781px){
+.case-page--service .direction-panel{grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr)!important;gap:clamp(20px,2.6vw,40px)!important}
+.case-page--service .direction-panel .direction-panel-copy{align-self:start!important;padding-top:8px!important;margin-top:0!important}
+.case-page--service #dir-panel-2 .v123-device-stage{padding:18px 4px!important;justify-items:center!important}
+.case-page--service #dir-panel-2 .v123-laptop{width:100%!important;max-width:680px!important;margin-inline:auto!important}
+.case-page--service #dir-panel-1 .v123-motion-space{width:100%;max-width:570px;margin-inline:auto;translate:-2% 0}
+}
+.case-page--service #dir-panel-0 .service-product-phone .device-showcase{display:grid!important;grid-template-columns:minmax(225px,248px) minmax(158px,184px)!important;grid-template-rows:auto auto!important;gap:14px clamp(20px,2.4vw,30px)!important;align-items:center!important;justify-content:center!important;width:100%!important;max-width:470px!important;margin:0 auto!important}
+.case-page--service #dir-panel-0 .service-product-phone .device-phone{grid-column:1!important;grid-row:1 / 3!important;width:min(100%,244px)!important;position:relative!important;inset:auto!important;transform:none!important;margin:0 auto!important;justify-self:center!important}
+.case-page--service #dir-panel-0 .service-product-phone .device-pills{grid-column:2!important;grid-row:1!important;display:flex!important;flex-direction:column!important;align-items:stretch!important;align-self:center!important;justify-content:center!important;position:static!important;transform:none!important;width:100%!important;max-width:176px!important;margin:0 auto!important;gap:8px!important}
+.case-page--service #dir-panel-0 .service-product-phone .device-pills button{display:flex!important;align-items:center!important;justify-content:center!important;min-height:33px!important;white-space:normal;max-width:100%;min-width:0;overflow-wrap:anywhere;padding:8px 10px!important;font-size:11px!important;line-height:1.15!important;border-radius:999px!important}
+.case-page--service #dir-panel-0 .service-product-phone .device-caption{grid-column:2!important;grid-row:2!important;position:static!important;transform:none!important;align-self:start!important;justify-self:center!important;width:100%!important;max-width:176px!important;margin:0 auto!important;display:flex!important;align-items:center!important;justify-content:center!important}
+.case-page--service #dir-panel-0 .service-product-phone .device-controls{position:static!important;transform:none!important;display:flex!important;flex-direction:row!important;justify-content:center!important;align-self:center!important;gap:8px!important;width:100%!important}
+.case-page--service #dir-panel-0 .service-product-phone .device-controls button{width:38px!important;height:38px!important;min-width:38px!important;min-height:38px!important;padding:0!important;font-size:17px!important}
+@media(max-width:780px){.case-page--service #dir-panel-0 .service-product-phone .device-showcase{max-width:480px!important}.case-page--service #dir-panel-0 .service-product-phone .device-phone{width:min(100%,216px)!important}}
+
+/* V14.9.11: support visual returned to a more compact width. */
+@media(min-width:781px){
+  .case-page--service #dir-panel-4{grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr)!important}
+  .case-page--service #dir-panel-4 .direction-panel-visual{display:flex!important;justify-content:center!important}
+  .case-page--service #dir-panel-4 .ref-chat{max-width:520px!important;width:100%!important;margin-inline:auto!important}
+}
+
+/* V14.9.17 — larger iPhone and more expressive Apple-like navigation */
+.case-page--service #dir-panel-0 .service-product-phone .device-showcase{grid-template-columns:minmax(250px,290px) minmax(220px,264px)!important;grid-template-rows:1fr!important;max-width:620px!important;column-gap:clamp(18px,2.6vw,36px)!important;align-items:center!important}
+.case-page--service #dir-panel-0 .service-product-phone .device-phone{grid-row:1!important;grid-column:1!important;width:min(100%,276px)!important;padding:2.35%!important;filter:drop-shadow(0 22px 30px rgba(21,38,57,.16)) drop-shadow(0 8px 12px rgba(21,38,57,.08))!important}
+.case-page--service #dir-panel-0 .service-product-phone .product-nav{grid-row:1;grid-column:2;min-width:0;width:100%;max-width:248px;box-sizing:border-box;align-self:center;padding:18px 16px 14px;background:linear-gradient(180deg,#f6f8fb 0%,#eef3f7 100%);border:1px solid #dbe5ee;border-radius:24px;box-shadow:0 18px 34px -28px rgba(36,59,85,.34), inset 0 1px 0 rgba(255,255,255,.92)}
+.case-page--service #dir-panel-0 .product-nav-title{display:block;margin:0 0 12px;padding:0 4px;font-size:11px;font-weight:780;letter-spacing:.11em;color:#7d90a4}
+.case-page--service #dir-panel-0 .product-nav .device-pills{display:grid!important;gap:7px!important;max-width:none!important;width:100%!important}
+.case-page--service #dir-panel-0 .product-nav .device-pills button{justify-content:flex-start!important;gap:10px!important;text-align:left!important;border:1px solid transparent!important;border-radius:14px!important;background:rgba(255,255,255,.38)!important;color:#587089!important;font-size:13px!important;font-weight:630!important;min-height:40px!important;padding:10px 12px!important;box-shadow:none!important;white-space:normal!important;transition:background .18s ease,border-color .18s ease,box-shadow .18s ease,color .18s ease,transform .18s ease!important}
+.case-page--service #dir-panel-0 .product-nav .device-pills button.active{background:#fff!important;color:#17395d!important;border-color:#d7e3ee!important;box-shadow:0 8px 20px -18px rgba(36,59,85,.32), 0 1px 2px rgba(36,59,85,.08)!important;font-weight:760!important}
+.case-page--service #dir-panel-0 .product-nav .device-pills button:hover{background:#fff!important;border-color:#dde6ef!important;transform:translateY(-1px)!important}
+.case-page--service #dir-panel-0 .product-nav .device-pills button svg{flex:none;width:16px;height:16px;stroke:currentColor;stroke-width:1.8;fill:none;stroke-linecap:round;stroke-linejoin:round;opacity:.95}
+.case-page--service #dir-panel-0 .product-nav .device-caption{max-width:none!important;display:block!important;border-top:1px solid #d9e3ed;margin-top:13px!important;padding-top:12px!important}
+.case-page--service #dir-panel-0 .product-nav .device-caption p{display:none!important}
+.case-page--service #dir-panel-0 .product-nav .device-controls{justify-content:space-between!important;align-items:center!important;gap:6px!important}
+.case-page--service #dir-panel-0 .product-nav .device-controls button{width:36px!important;min-width:36px!important;height:36px!important;min-height:36px!important;background:#f7fafc!important;border:1px solid #d6e1eb!important;border-radius:999px!important;color:#355474!important;box-shadow:0 6px 16px -14px rgba(36,59,85,.34)!important}
+.case-page--service #dir-panel-0 .product-nav .device-controls button:hover{background:#fff!important;border-color:#cfdce8!important}
+.case-page--service #dir-panel-0 .product-nav-count{font-size:12px;font-weight:760;color:#6c8196;font-variant-numeric:tabular-nums;white-space:nowrap;letter-spacing:.03em}
+@media(max-width:780px){.case-page--service #dir-panel-0 .service-product-phone .device-showcase{grid-template-columns:minmax(0,1fr)!important;max-width:420px!important;row-gap:14px!important}.case-page--service #dir-panel-0 .service-product-phone .device-phone{width:min(100%,238px)!important}.case-page--service #dir-panel-0 .service-product-phone .product-nav{max-width:260px!important;justify-self:center!important}}
+@media(max-width:520px){.case-page--service #dir-panel-0 .service-product-phone .product-nav{padding:12px 10px;border-radius:18px;max-width:240px!important}.case-page--service #dir-panel-0 .product-nav .device-pills{gap:5px!important}.case-page--service #dir-panel-0 .product-nav .device-pills button{font-size:11px!important;gap:7px!important;padding:8px 10px!important;min-height:34px!important;border-radius:12px!important}.case-page--service #dir-panel-0 .product-nav .device-pills button svg{width:14px;height:14px}.case-page--service #dir-panel-0 .product-nav-title{font-size:9px}.case-page--service #dir-panel-0 .product-nav .device-controls button{width:30px!important;min-width:30px!important;height:30px!important;min-height:30px!important}.case-page--service #dir-panel-0 .product-nav-count{font-size:10px}}
+
+/* V14.9.19 — rounded product navigation, closer to the phone. */
+.case-page--service #dir-panel-0 .service-product-phone .device-showcase{grid-template-columns:minmax(0,290px) minmax(0,248px)!important;column-gap:clamp(10px,1.2vw,18px)!important;max-width:556px!important}
+.case-page--service #dir-panel-0 .service-product-phone .product-nav{justify-self:start;border-radius:36px;background:linear-gradient(155deg,#fff 0%,#f1f4f7 100%);border:1px solid #e0e6ed;box-shadow:0 16px 38px -24px #34485e55,inset 0 1px 0 #fff;padding:18px 14px 14px}
+.case-page--service #dir-panel-0 .product-nav .device-pills{grid-template-columns:minmax(0,1fr);justify-content:stretch!important;gap:6px!important}
+.case-page--service #dir-panel-0 .product-nav .device-pills button{width:100%;border-radius:999px!important;background:#e9eef3!important;color:#41566d!important;padding:10px 12px!important}
+.case-page--service #dir-panel-0 .product-nav .device-pills button.active{background:#23384e!important;color:#fff!important;border-color:#23384e!important;box-shadow:0 6px 14px -8px #20364e88!important}
+.case-page--service #dir-panel-0 .product-nav .device-pills button:not(.active):hover{background:#fff!important}
+@media(max-width:780px){.case-page--service #dir-panel-0 .service-product-phone .device-showcase{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)!important;max-width:480px!important;gap:10px!important}.case-page--service #dir-panel-0 .service-product-phone .product-nav{justify-self:start!important;border-radius:26px;padding:9px 7px}.case-page--service #dir-panel-0 .product-nav .device-pills button{padding:7px 6px!important;gap:5px!important;overflow-wrap:anywhere}.case-page--service #dir-panel-0 .product-nav .device-controls button{width:24px!important;min-width:24px!important}.case-page--service #dir-panel-0 .product-nav-title{letter-spacing:.04em}}
+
+/* V14.9.20: move only the navigation toward the center of the space on the right. */
+@media(min-width:781px){
+.case-page--service #dir-panel-0 .service-product-phone .product-nav{position:relative;left:clamp(0px,calc((100vw - 850px)*.045),24px);}
+}

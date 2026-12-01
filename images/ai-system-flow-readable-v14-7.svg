@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="855" viewBox="0 0 1440 855" role="img" aria-labelledby="title desc">
+<title id="title">AI-System — интеллектуальное управление задачами</title>
+<desc id="desc">Входной запрос поступает в семантический маршрутизатор, затем Dynamic Agent Pool распределяет задачи между исполнителями, а память и проверка помогают сохранять контекст и подтверждать результаты.</desc>
+<defs>
+<linearGradient id="surface" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f7fafe"/><stop offset="1" stop-color="#eaf1f8"/></linearGradient>
+<linearGradient id="deep" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1c3045"/><stop offset="1" stop-color="#334f6a"/></linearGradient>
+<pattern id="dots" width="23" height="23" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#c8d5e3" opacity=".55"/></pattern>
+<filter id="shadow" x="-20%" y="-40%" width="150%" height="200%"><feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#54708f" flood-opacity=".10"/></filter>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8ba8c5"/></marker>
+</defs>
+<rect width="1440" height="855" rx="20" fill="url(#surface)"/>
+<rect width="1440" height="855" rx="20" fill="url(#dots)"/>
+<rect x="45" y="42" width="1350" height="771" rx="28" fill="#ffffff" opacity=".91" stroke="#dfe8f1"/>
+<text x="86" y="99" font-size="25" font-weight="800" letter-spacing="2" font-family="Golos Text, Arial, sans-serif" fill="#728ca4">AI-SYSTEM / INTELLIGENT WORKFLOW</text>
+<text x="86" y="160" font-size="48" font-weight="760" font-family="Golos Text, Arial, sans-serif" fill="#20364d">Интеллектуальная маршрутизация</text>
+<text x="87" y="202" font-size="24" font-weight="500" font-family="Golos Text, Arial, sans-serif" fill="#667e94">Задача · контекст · распределение · проверка</text>
+<!-- connectors behind nodes -->
+<g fill="none" stroke="#92acc5" stroke-width="5.5" stroke-linecap="round" marker-end="url(#arrow)">
+<path d="M375 383 C414 383 414 383 448 383"/>
+<path d="M744 383 C789 383 789 383 823 383"/>
+<path d="M1052 529 C1052 564 1015 576 985 595"/>
+<path d="M615 529 C615 561 615 569 615 595"/>
+</g>
+<path d="M710 712 C748 746 831 746 873 713" stroke="#a6bad0" stroke-width="4" stroke-dasharray="8 11" fill="none"/>
+<g font-family="Golos Text, Arial, sans-serif">
+<!-- input panel -->
+<rect x="89" y="289" width="286" height="240" rx="24" fill="#fff" stroke="#dce5ef" stroke-width="2" filter="url(#shadow)"/>
+<text x="119" y="332" font-size="21" font-weight="800" fill="#7790a7">01 / ВХОД</text>
+<text x="119" y="382" font-size="32" font-weight="750" fill="#24394e">Запрос</text>
+<text x="119" y="419" font-size="22" font-weight="500" fill="#718498">Что нужно выполнить</text>
+<rect x="118" y="450" width="228" height="48" rx="12" fill="#eef3f9"/>
+<circle cx="145" cy="474" r="8" fill="#7799b9"/>
+<text x="163" y="481" font-size="20" font-weight="650" fill="#455e77">Контекст задачи</text>
+<!-- orchestrator -->
+<rect x="449" y="272" width="296" height="257" rx="26" fill="url(#deep)" filter="url(#shadow)"/>
+<text x="482" y="318" font-size="21" font-weight="800" fill="#bed0e4" letter-spacing=".6">02 / УПРАВЛЕНИЕ</text>
+<text x="482" y="374" font-size="37" font-weight="780" fill="#fff">AI-System</text>
+<text x="482" y="411" font-size="22" font-weight="500" fill="#d1dfed">Маршрутизатор</text>
+<rect x="480" y="442" width="122" height="49" rx="11" fill="#496781"/>
+<text x="497" y="473" font-size="20" font-weight="650" fill="#fff">План</text>
+<rect x="615" y="442" width="99" height="49" rx="11" fill="#496781"/>
+<text x="630" y="473" font-size="20" font-weight="650" fill="#fff">Роли</text>
+<!-- executors -->
+<rect x="827" y="288" width="520" height="242" rx="24" fill="#fbfcfe" stroke="#dce5ef" stroke-width="2" filter="url(#shadow)"/>
+<text x="858" y="333" font-size="21" font-weight="800" fill="#7790a7">03 / ИСПОЛНЕНИЕ</text>
+<text x="858" y="380" font-size="30" font-weight="750" fill="#23394e">Dynamic Agent Pool</text>
+<text x="858" y="410" font-size="19" font-weight="500" fill="#7890a6">Специализированные ИИ и инструменты</text>
+<rect x="859" y="441" width="142" height="54" rx="13" fill="#edf2fc" stroke="#dce6f5"/>
+<text x="882" y="476" font-size="19" font-weight="720" fill="#45668f">Аналитика</text>
+<rect x="1013" y="441" width="139" height="54" rx="13" fill="#eef7f6" stroke="#dfebe9"/>
+<text x="1039" y="476" font-size="19" font-weight="720" fill="#537f7b">Агенты</text>
+<rect x="1164" y="441" width="150" height="54" rx="13" fill="#f5f0fc" stroke="#e9e0f8"/>
+<text x="1185" y="476" font-size="19" font-weight="720" fill="#796596">Инструменты</text>
+<!-- bottom: two linked modules -->
+<rect x="449" y="592" width="296" height="130" rx="22" fill="#eff3fc" stroke="#d5e0ef" stroke-width="2"/>
+<circle cx="483" cy="631" r="11" fill="#a4a0cd"/>
+<text x="506" y="642" font-size="25" font-weight="760" fill="#354d6c">Общая память</text>
+<text x="483" y="681" font-size="20" font-weight="520" fill="#647b93">Контекст, решения, история</text>
+<rect x="827" y="592" width="520" height="130" rx="22" fill="#eef7f4" stroke="#d6e9e3" stroke-width="2"/>
+<circle cx="862" cy="631" r="11" fill="#79b39e"/>
+<text x="885" y="642" font-size="25" font-weight="760" fill="#315c53">Проверка результата</text>
+<text x="861" y="681" font-size="20" font-weight="520" fill="#69897e">Контрольные точки, тесты и отчёты</text>
+<text x="92" y="777" font-size="18" font-weight="690" letter-spacing="1" fill="#8ca0b5">ПРИМЕР АРХИТЕКТУРЫ · НЕ ЖИВОЙ СТАТУС</text>
+</g>
+</svg>

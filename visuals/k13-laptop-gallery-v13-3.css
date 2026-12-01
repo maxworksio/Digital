@@ -1,0 +1,107 @@
+
+.k13-gallery{margin-top:clamp(52px,7vw,94px);padding:0;background:transparent;border:0}
+.k13-gallery-header{margin-bottom:28px}
+.k13-gallery-kicker{display:block;font-size:12px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:#77899c;margin-bottom:14px}
+.k13-gallery-header h2{font-size:clamp(31px,3.4vw,46px);line-height:1.14;letter-spacing:-.045em}
+.k13-gallery-header p{font-size:16px;line-height:1.6;color:#596d81;max-width:57ch;margin:16px 0 0}
+.k13-gallery-tabs{display:flex;flex-wrap:wrap;gap:0 clamp(12px,1.7vw,24px);border-bottom:1px solid #dce4ec;padding-bottom:1px}
+.k13-gallery-tabs button{display:flex;align-items:center;gap:6px;min-height:43px;padding:10px 0;margin-bottom:-1px;border:0;border-bottom:2px solid transparent;background:none;color:#65778b;cursor:pointer;font-size:13px;font-weight:700;line-height:1.2;font-family:inherit;transition:color .2s,border-color .2s}
+.k13-gallery-tabs button small{font-size:11px;color:#90a0b0}
+.k13-gallery-tabs button[aria-selected='true']{color:#182431;border-color:#315b82}
+.k13-gallery-tabs button:hover{color:#223a56}
+.k13-gallery-tabs button:focus-visible,.k13-gallery-controls button:focus-visible,.k13-zoom-tools button:focus-visible{outline:2px solid #376b9b;outline-offset:3px}
+.k13-gallery-layout{display:grid;grid-template-columns:minmax(270px,.72fr) minmax(0,1.28fr);align-items:center;gap:clamp(28px,4.6vw,70px);padding:clamp(34px,4.2vw,58px) 0 26px}
+.k13-gallery .k13-laptop-area{min-width:0;width:100%}
+.k13-gallery .k13-laptop{max-width:850px;width:100%;margin:0 auto}
+.k13-gallery .k13-laptop-lid{width:94%;margin:0 auto;border:clamp(7px,.7vw,11px) solid #182431;border-bottom-width:clamp(9px,.8vw,13px);border-radius:15px 15px 5px 5px;background:#182431;box-shadow:0 20px 42px -34px rgba(14,30,48,.65);overflow:hidden}
+.k13-gallery .k13-laptop-top{position:relative;height:10px;display:flex;justify-content:center;align-items:center;background:#182431}
+.k13-gallery .k13-laptop-top span{display:block;width:5px;height:5px;border-radius:50%;background:#435363;box-shadow:0 0 0 2px #26384a}
+.k13-gallery .k13-laptop-screen{position:relative;width:100%;aspect-ratio:var(--k13-screen-ratio, 16 / 10);overflow:hidden;background:#e9eef4;cursor:crosshair;isolation:isolate}
+.k13-gallery .k13-laptop-screen>img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:contain;object-position:center;user-select:none;-webkit-user-drag:none}
+.k13-gallery .k13-laptop-screen>img[hidden]{display:none!important}
+.k13-gallery .k13-laptop-base{height:clamp(14px,1.65vw,22px);margin:0;position:relative;clip-path:polygon(3% 0,97% 0,100% 73%,98.5% 100%,1.5% 100%,0 73%);background:linear-gradient(180deg,#f4f6f8 0%,#cbd4df 52%,#8294a6 91%,#d3dce4 100%);box-shadow:0 7px 14px -9px #40556855}
+.k13-gallery .k13-laptop-base span{position:absolute;top:0;left:41%;width:18%;height:28%;border-radius:0 0 9px 9px;background:#bac6d1}
+
+.k13-magnifier{position:absolute;top:50%;left:50%;width:190px;height:190px;z-index:3;border-radius:50%;border:2px solid #f8fafc;box-shadow:0 6px 25px #07192c55,0 0 0 1px #34516d33;background-color:#e9eef4;background-repeat:no-repeat;pointer-events:none;opacity:0;transform:translate(-50%,-50%);transition:opacity 120ms ease}
+.k13-magnifier.is-visible{opacity:1}
+.k13-gallery-panels{position:relative;min-width:0;min-height:245px}
+.k13-gallery-panel{max-width:470px}
+.k13-gallery-panel[hidden]{display:none!important}
+.k13-gallery-panel:not([hidden]){animation:k13-copy-enter .28s ease both}
+.k13-gallery-step{display:block;margin-bottom:16px;font-size:12px;font-weight:800;letter-spacing:.11em;color:#8092a4}
+.k13-gallery-panel h3{font-size:clamp(28px,3vw,42px);line-height:1.18;letter-spacing:-.043em;margin:0 0 18px}
+.k13-gallery-panel p{font-size:clamp(17px,1.5vw,20px);line-height:1.62;color:#46596d;margin:0}
+.k13-gallery-footer{display:flex;justify-content:flex-end;align-items:center;gap:24px;min-height:65px}
+.k13-gallery-footer>span{font-size:13px;font-weight:750;color:#5d7287}
+.k13-gallery-controls{display:flex;gap:8px}
+.k13-gallery-controls button{width:46px;height:46px;display:grid;place-items:center;border:1px solid #dae4ed;border-radius:50%;background:#fff;color:#233b52;cursor:pointer;font-size:24px;font-weight:500;line-height:1;font-family:inherit;transition:background .2s,border-color .2s}
+.k13-gallery-controls button:hover{background:#f0f5fa;border-color:#b7cadd}
+.k13-zoom-dialog{position:fixed;inset:0;margin:auto;max-width:min(1200px,calc(100vw - 24px));width:100%;height:min(92dvh,960px);max-height:92dvh;padding:0;border:1px solid #d4dee8;border-radius:18px;background:#f4f7fa;color:#182b3e;box-shadow:0 30px 80px #091c35bb;overflow:hidden}
+.k13-zoom-dialog::backdrop{background:rgba(10,20,33,.8)}
+.k13-zoom-shell{height:100%;display:flex;flex-direction:column;min-height:0}
+.k13-zoom-toolbar{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:13px 18px;background:#fff;border-bottom:1px solid #dce4ec;min-height:62px}
+.k13-zoom-toolbar strong{font-size:14px;line-height:1.35}
+.k13-zoom-tools{display:flex;align-items:center;gap:8px;flex-shrink:0}
+.k13-zoom-tools button{font-size:14px;font-weight:700;line-height:1;font-family:inherit;color:#23405a;background:#f0f4f8;border:1px solid #dbe4ed;border-radius:8px;padding:9px 11px;min-width:36px;cursor:pointer}
+.k13-zoom-tools output{font-size:12px;font-variant-numeric:tabular-nums;min-width:44px;text-align:center}
+.k13-zoom-scroll{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;padding:18px;touch-action:pan-x pan-y}
+.k13-zoom-scroll img{display:block;width:100%;height:auto;max-width:none;margin:0 auto;box-shadow:0 9px 32px #12314f1e}
+@keyframes k13-copy-enter{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}
+@media(max-width:940px){.k13-gallery-layout{grid-template-columns:1fr;gap:30px}.k13-gallery .k13-laptop-area{max-width:800px;margin:auto}.k13-gallery-panels{min-height:0}.k13-gallery-panel{max-width:850px}.k13-gallery-panel h3{max-width:25ch}}
+@media(max-width:520px){.k13-gallery-tabs{column-gap:15px}.k13-gallery-tabs button{font-size:12px;min-height:41px}.k13-gallery-layout{padding-top:25px}.k13-gallery .k13-laptop-lid{width:98%;border-width:6px;border-bottom-width:8px;border-radius:9px 9px 3px 3px}.k13-gallery .k13-laptop-top{height:6px}.k13-gallery-panel h3{font-size:29px}.k13-gallery-panel p{font-size:16px;line-height:1.55}.k13-zoom-toolbar{align-items:flex-start;padding:11px 12px;flex-wrap:wrap}.k13-zoom-tools{width:100%;justify-content:flex-end}.k13-zoom-dialog{height:96dvh;max-height:96dvh;max-width:calc(100vw - 12px)}}
+@media(hover:none),(pointer:coarse){.k13-gallery .k13-laptop-screen{cursor:zoom-in}.k13-magnifier{display:none}}
+@media(prefers-reduced-motion:reduce){.k13-magnifier,.k13-gallery-controls button,.k13-gallery-tabs button{transition:none}.k13-gallery-panel:not([hidden]){animation:none}}
+
+/* Consistent viewport across differently shaped originals: never crop the image. */
+.k13-gallery .k13-laptop-screen::before{content:"";position:absolute;inset:-14px;background-image:var(--k13-active-screen,none);background-position:center;background-size:cover;filter:blur(20px) saturate(.7);opacity:.13;pointer-events:none;z-index:0}
+.k13-gallery .k13-laptop-screen>img{z-index:1;object-fit:contain;filter:drop-shadow(0 2px 8px #10223416)}
+.k13-gallery .k13-magnifier{z-index:3}
+.k13-gallery .k13-gallery-layout{align-items:center;gap:clamp(26px,3.8vw,56px)}
+.k13-gallery .k13-gallery-panel{max-width:540px}
+.k13-gallery .k13-gallery-panel p{font-size:clamp(17px,1.45vw,20px);line-height:1.62}
+.k13-gallery .k13-laptop-screen{background:#e7ebef}
+.k13-gallery .k13-gallery-tabs{column-gap:clamp(10px,1.15vw,19px)}
+.k13-gallery .k13-gallery-tabs button{white-space:nowrap}
+.k13-gallery .k13-gallery-footer{justify-content:flex-end}
+@media(max-width:940px){.k13-gallery .k13-gallery-layout{display:flex;flex-direction:column;align-items:stretch}.k13-gallery .k13-gallery-panels{order:0}.k13-gallery .k13-laptop-area{order:1}}
+
+
+/* Per-screen fitting adjustments requested in V13.5 */
+.k13-gallery .k13-laptop-screen[data-active-index="1"]>img:not([hidden]),
+.k13-gallery .k13-laptop-screen[data-active-index="2"]>img:not([hidden]),
+.k13-gallery .k13-laptop-screen[data-active-index="3"]>img:not([hidden]),
+.k13-gallery .k13-laptop-screen[data-active-index="4"]>img:not([hidden]),
+.k13-gallery .k13-laptop-screen[data-active-index="5"]>img:not([hidden]){object-fit:contain;object-position:center top;}
+.k13-gallery .k13-laptop-screen[data-active-index="8"]>img:not([hidden]){object-fit:contain;object-position:center top;}
+
+
+/* V14.1 · Smooth, non-destructive gallery transitions */
+.k13-gallery .k13-laptop-screen{
+  transition:aspect-ratio .62s cubic-bezier(.22,1,.36,1);
+}
+.k13-gallery .k13-laptop-screen>img{
+  opacity:0;
+  transition:opacity .48s ease-in-out;
+  will-change:opacity;
+}
+.k13-gallery .k13-laptop-screen>img.is-active{opacity:1}
+.k13-gallery .k13-laptop-screen>img.is-exiting{opacity:0}
+@media(prefers-reduced-motion:reduce){
+  .k13-gallery .k13-laptop-screen,
+  .k13-gallery .k13-laptop-screen>img{transition:none!important}
+}
+
+/* V14.9.18: reduce the laptop width without stretching the screenshots. */
+@media(min-width:941px){.k13-gallery .k13-laptop-area .k13-laptop{width:90%!important;max-width:765px;margin-inline:auto!important}}
+
+/* V14.9.19 — first screen: more natural 16:10 chassis, original screenshot contained. */
+.k13-gallery .k13-laptop-screen[data-active-index="1"]{aspect-ratio:16 / 10!important}
+.k13-gallery .k13-laptop-screen[data-active-index="1"]>img{object-fit:contain!important;object-position:center center!important}
+
+/* Keep the copy, device stage and navigation footprint stable between slides. */
+.k13-gallery .k13-gallery-panels{display:grid;align-items:center}
+.k13-gallery .k13-gallery-panel{grid-area:1 / 1}
+.k13-gallery .k13-gallery-panel[hidden]{display:block!important;visibility:hidden;pointer-events:none}
+.k13-gallery .k13-laptop-area{display:grid;align-items:center}
+.k13-gallery .k13-gallery-footer{width:100%;flex-shrink:0}
+.k13-gallery .k13-gallery-footer>span{min-width:5ch;font-variant-numeric:tabular-nums}

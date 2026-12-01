@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" role="img" aria-label="AI-System: единая логика для работы разных ИИ">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8fafc"/><stop offset="1" stop-color="#edf2f7"/></linearGradient>
+  <linearGradient id="core" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#274059"/><stop offset="1" stop-color="#1c2f43"/></linearGradient>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#98a9bb" flood-opacity=".18"/></filter>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.2" fill="#cad6e3"/></pattern>
+</defs>
+<rect width="1280" height="800" rx="28" fill="url(#bg)"/>
+<rect x="44" y="44" width="1192" height="712" rx="28" fill="#fdfefe" stroke="#dbe5ee" filter="url(#shadow)"/>
+<rect x="68" y="68" width="1144" height="664" rx="22" fill="url(#dots)" opacity=".95"/>
+<path d="M300 387 C388 387 414 324 486 324" fill="none" stroke="#8eabc9" stroke-width="5" stroke-linecap="round"/>
+<path d="M646 274 C768 274 804 204 922 204" fill="none" stroke="#8eabc9" stroke-width="5" stroke-linecap="round"/>
+<path d="M646 286 C770 286 807 288 925 288" fill="none" stroke="#8eabc9" stroke-width="5" stroke-linecap="round"/>
+<path d="M646 298 C764 298 802 393 924 392" fill="none" stroke="#8eabc9" stroke-width="5" stroke-linecap="round"/>
+<path d="M535 456 C535 532 420 560 334 560" fill="none" stroke="#8eabc9" stroke-width="5" stroke-linecap="round"/>
+<g fill="#8eabc9"><circle cx="392" cy="352" r="7"/><circle cx="770" cy="234" r="7"/><circle cx="784" cy="286" r="7"/><circle cx="780" cy="346" r="7"/><circle cx="462" cy="519" r="7"/></g>
+<g transform="translate(487 212)">
+  <rect width="190" height="160" rx="22" fill="url(#core)"/>
+  <text x="95" y="68" text-anchor="middle" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="38" font-weight="700" fill="#ffffff">AI-System</text>
+  <text x="95" y="102" text-anchor="middle" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="17" font-weight="500" fill="#c0d2e4">Оркестрация и маршрутизация</text>
+  <text x="95" y="126" text-anchor="middle" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="17" font-weight="500" fill="#c0d2e4">Контекст · инструменты · контроль</text>
+</g>
+<g transform="translate(120 330)">
+  <rect width="180" height="92" rx="18" fill="#ffffff" stroke="#dae4ee"/>
+  <circle cx="26" cy="31" r="11" fill="#dfe8f2"/><path d="M22 31h8M26 27v8" stroke="#5e7ea2" stroke-width="2.4" stroke-linecap="round"/>
+  <text x="48" y="35" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#24384d">Запрос</text>
+  <text x="26" y="63" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="16" font-weight="500" fill="#72869b">Исходная задача и ограничения</text>
+</g>
+<g transform="translate(924 157)">
+  <rect width="210" height="92" rx="18" fill="#ffffff" stroke="#dae4ee"/>
+  <circle cx="26" cy="31" r="11" fill="#e5eef9"/><path d="M20 31h12M26 25v12" stroke="#5e7ea2" stroke-width="2.4" stroke-linecap="round"/>
+  <text x="48" y="35" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#24384d">Исполнители</text>
+  <text x="26" y="63" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="16" font-weight="500" fill="#72869b">Агенты и рабочие роли</text>
+</g>
+<g transform="translate(927 241)">
+  <rect width="207" height="92" rx="18" fill="#ffffff" stroke="#dae4ee"/>
+  <circle cx="26" cy="31" r="11" fill="#e6f0f5"/><path d="M22 29h8M22 33h8" stroke="#6b8aa6" stroke-width="2.4" stroke-linecap="round"/>
+  <text x="48" y="35" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#24384d">Инструменты</text>
+  <text x="26" y="63" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="16" font-weight="500" fill="#72869b">Подбор действий и среды</text>
+</g>
+<g transform="translate(925 347)">
+  <rect width="209" height="92" rx="18" fill="#ffffff" stroke="#dae4ee"/>
+  <circle cx="26" cy="31" r="11" fill="#ebf3e8"/><path d="M21 31l4 4 7-9" fill="none" stroke="#7aa485" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="48" y="35" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#24384d">Проверка</text>
+  <text x="26" y="63" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="16" font-weight="500" fill="#72869b">Файлы, тесты и критерии</text>
+</g>
+<g transform="translate(164 514)">
+  <rect width="216" height="98" rx="18" fill="#ffffff" stroke="#dae4ee"/>
+  <circle cx="26" cy="31" r="11" fill="#efe9f9"/><path d="M21 27h10v10H21z" fill="none" stroke="#8b77b4" stroke-width="2.4" stroke-linejoin="round"/>
+  <text x="48" y="35" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#24384d">Общая память</text>
+  <text x="26" y="63" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="16" font-weight="500" fill="#72869b">Контекст, решения и опыт</text>
+</g>
+<text x="112" y="120" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#2a3e54">Принцип работы AI-System</text>
+<text x="112" y="156" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="18" font-weight="500" fill="#708396">Единая логика связывает запрос, агентов, инструменты, память и проверку результата.</text>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="860" viewBox="0 0 1280 860" role="img" aria-label="Интеллектуальная архитектура AI-System">
+<defs>
+  <linearGradient id="fbg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8fafc"/><stop offset="1" stop-color="#edf2f7"/></linearGradient>
+  <linearGradient id="core2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#273e56"/><stop offset="1" stop-color="#16293a"/></linearGradient>
+  <filter id="shadow2" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#8ea1b4" flood-opacity=".18"/></filter>
+  <pattern id="fdots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.15" fill="#ced8e3"/></pattern>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#89a4c1"/></marker>
+</defs>
+<rect width="1280" height="860" rx="26" fill="url(#fbg)"/>
+<rect x="36" y="36" width="1208" height="788" rx="28" fill="#ffffff" stroke="#dde6ee" filter="url(#shadow2)"/>
+<rect x="62" y="62" width="1156" height="736" rx="24" fill="url(#fdots)"/>
+<g stroke="#89a4c1" stroke-width="5" fill="none" stroke-linecap="round" marker-end="url(#arrow)">
+  <path d="M378 242 C462 242 486 242 566 242"/>
+  <path d="M378 382 C452 382 475 356 566 356"/>
+  <path d="M378 520 C455 520 472 468 566 468"/>
+  <path d="M714 242 C807 242 823 171 930 171"/>
+  <path d="M714 267 C807 267 823 278 930 278"/>
+  <path d="M714 382 C808 382 818 382 928 382"/>
+  <path d="M714 470 C804 470 822 514 930 514"/>
+  <path d="M714 494 C814 494 835 616 931 616"/>
+</g>
+<g transform="translate(570 273)">
+  <rect width="148" height="180" rx="26" fill="url(#core2)"/>
+  <text x="74" y="74" text-anchor="middle" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="34" font-weight="700" fill="#ffffff">AI-System</text>
+  <text x="74" y="107" text-anchor="middle" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="17" font-weight="500" fill="#c0d1e3">Оркестратор</text>
+  <text x="74" y="132" text-anchor="middle" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="16" font-weight="500" fill="#c0d1e3">Планирование</text>
+  <text x="74" y="154" text-anchor="middle" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="16" font-weight="500" fill="#c0d1e3">Контекст · контроль</text>
+</g>
+<g transform="translate(110 198)"><rect width="268" height="88" rx="18" fill="#ffffff" stroke="#dbe4ee"/>
+    <text x="24" y="33" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#26394e">Запрос</text>
+    <text x="24" y="59" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="16" font-weight="500" fill="#72869b">Задача и ограничения</text></g><g transform="translate(110 338)"><rect width="268" height="88" rx="18" fill="#ffffff" stroke="#dbe4ee"/>
+    <text x="24" y="33" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#26394e">Динамический план</text>
+    <text x="24" y="59" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="16" font-weight="500" fill="#72869b">Маршрутизация и этапы</text></g><g transform="translate(110 476)"><rect width="268" height="88" rx="18" fill="#ffffff" stroke="#dbe4ee"/>
+    <text x="24" y="33" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#26394e">Общая память</text>
+    <text x="24" y="59" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="16" font-weight="500" fill="#72869b">Контекст и решения</text></g><g transform="translate(930 128)"><rect width="238" height="88" rx="18" fill="#ffffff" stroke="#dbe4ee"/>
+    <text x="24" y="33" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#26394e">AI-агенты</text>
+    <text x="24" y="59" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="16" font-weight="500" fill="#72869b">Специализированные роли</text></g><g transform="translate(930 234)"><rect width="238" height="88" rx="18" fill="#ffffff" stroke="#dbe4ee"/>
+    <text x="24" y="33" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#26394e">Инструменты</text>
+    <text x="24" y="59" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="16" font-weight="500" fill="#72869b">Приложения и среда</text></g><g transform="translate(928 338)"><rect width="240" height="88" rx="18" fill="#ffffff" stroke="#dbe4ee"/>
+    <text x="24" y="33" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#26394e">Проверка</text>
+    <text x="24" y="59" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="16" font-weight="500" fill="#72869b">Тесты и критерии</text></g><g transform="translate(930 470)"><rect width="238" height="88" rx="18" fill="#ffffff" stroke="#dbe4ee"/>
+    <text x="24" y="33" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#26394e">Obsidian</text>
+    <text x="24" y="59" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="16" font-weight="500" fill="#72869b">Просмотр базы знаний</text></g><g transform="translate(931 572)"><rect width="237" height="88" rx="18" fill="#ffffff" stroke="#dbe4ee"/>
+    <text x="24" y="33" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#26394e">История</text>
+    <text x="24" y="59" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="16" font-weight="500" fill="#72869b">Сессии и изменения</text></g>
+<g transform="translate(110 637)">
+  <rect width="1058" height="108" rx="22" fill="#f6f9fc" stroke="#dce5ef"/>
+  <text x="30" y="38" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#2b3f55">Как это работает</text>
+  <text x="30" y="68" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="15" font-weight="500" fill="#6e8298">Система анализирует запрос, собирает контекст, распределяет работу между агентами, использует подходящие инструменты и подтверждает результат через проверку.</text>
+  <text x="30" y="90" font-family="Golos Text, Segoe UI, Arial, sans-serif" font-size="15" font-weight="500" fill="#6e8298">Память и история изменений помогают адаптироваться между сессиями и не терять накопленные решения.</text>
+</g>
+</svg>

@@ -1,0 +1,27 @@
+/* Preserve left copy and reserve the right for a future approved visual. */
+.case-page--agents .agents-future{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;align-items:start!important}
+.case-page--agents .agents-future-copy{min-width:0}
+.case-page--agents .agents-scrollbox--future{height:352px;max-height:352px!important;overflow-y:auto!important;overflow-x:hidden!important}
+.case-page--agents .agents-scrollbox--future .fade-scroll{height:100%;--fade-edge:46px}
+@media(max-width:780px){.case-page--agents .agents-future{grid-template-columns:minmax(0,1fr)!important}.case-page--agents .agents-scrollbox--future{height:310px;max-height:310px!important}}
+
+.case-page--agents .agents-scrollbox--future:has(> .fade-scroll){overflow:hidden!important}
+
+/* V14.9.13: lighter approved presentation for Network / Constellation. */
+.case-page--agents .agents-constellation{align-self:center;justify-self:center;width:100%;max-width:500px;aspect-ratio:1;min-width:0;border:1px solid #d9e4ee;border-radius:28px;background:radial-gradient(circle at 50% 42%,#ffffff 0%,#fbfcfe 56%,#eef3f8 100%);box-shadow:0 26px 54px -38px rgba(33,55,78,.22), inset 0 1px 0 rgba(255,255,255,.98);overflow:hidden;box-sizing:border-box}
+.case-page--agents .agents-constellation canvas{display:block;width:100%;height:100%;color:#435f7d;filter:drop-shadow(0 0 10px rgba(114,138,167,.22)) drop-shadow(0 0 24px rgba(151,173,198,.16)) contrast(1.05) brightness(1.02)}
+
+/* V14.9.15 — explicit light surface, no dark panel */
+.case-page--agents .agents-future .agents-constellation{background:#fff!important;background-image:none!important;border:0!important;box-shadow:none!important}
+.case-page--agents .agents-future .agents-constellation canvas{background:transparent!important;color:#244b76!important;filter:none!important}
+
+/* V14.9.16: enlarge the original constellation, keeping the white surface. */
+.case-page--agents .agents-future .agents-constellation canvas{transform:scale(1.30);transform-origin:center center}
+
+/* V14.9.18: natural heading wrap across the available copy column. */
+.case-page--agents .agents-future .agents-future-copy h2{max-width:100%!important;text-wrap:balance;overflow-wrap:normal;word-break:normal}
+
+/* Slightly narrower reading column; keep the illustration and heading in place. */
+@media(min-width:781px){.case-page--agents .agents-future-copy .agents-scrollbox--future{width:97%}}
+
+.case-page--agents .agents-future .agents-future-copy h2{font-size:clamp(34px,3.4vw,48px)!important}
